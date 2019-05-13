@@ -229,3 +229,82 @@ $ ipfinder -r "Telecom Algeria"
 
 ## Fetching firewall information
 you can lookup with **argument** or **interactively** 
+[supported format](https://ipfinder.io/docs/?shell#firewall)
+```bash
+$ ipfinder -f as36947 --format apache_allow
+# -------------------------------------------------------
+# Source: https://ipfinder.io/
+# -------------------------------------------------------
+# _____ ______   __  _             _
+#|_   _|| ___ \ / _|(_)           | |
+#  | |  | |_/ /| |_  _  _ __    __| |  ___  _ __
+#  | |  |  __/ |  _|| || '_ \  / _` | / _ \| '__|
+# _| |_ | |    | |  | || | | || (_| ||  __/| |
+# \___/ \_|    |_|  |_||_| |_| \__,_| \___||_|
+#
+#______  _                             _  _
+#|  ___|(_)                           | || |
+#| |_    _  _ __  ___ __      __ __ _ | || |
+#|  _|  | || '__|/ _ \ \ /\ / // _` || || |
+#| |    | || |  |  __/ \ V  V /| (_| || || |
+#\_|    |_||_|   \___|  \_/\_/  \__,_||_||_|
+# -------------------------------------------------------
+# [Important] Please update this list every month
+# May 13, 2019, 8:07 pm
+# Total ips: 7,929,600
+# Download by ASN: AS36947
+# -------------------------------------------------------
+allow from 105.100.0.0/16 
+allow from 105.101.0.0/16 
+allow from 105.102.0.0/18 
+allow from 105.102.128.0/17 
+allow from 105.102.64.0/19 
+allow from 105.103.0.0/16 
+allow from 105.104.0.0/17 
+allow from 105.104.128.0/20 
+allow from 105.104.144.0/21 
+allow from 105.104.152.0/21 
+allow from 105.104.160.0/19 
+allow from 105.104.192.0/19 
+allow from 105.104.224.0/19 
+allow from 105.105.0.0/17 
+allow from 105.105.128.0/18 
+allow from 105.105.192.0/19 
+allow from 105.105.240.0/20 
+allow from 105.106.0.0/19 
+allow from 105.106.128.0/18 
+allow from 105.106.192.0/20 
+allow from 105.106.208.0/20 
+allow from 105.106.224.0/19 
+allow from 105.106.32.0/20 
+allow from 105.106.48.0/20 
+allow from 105.106.64.0/19 
+allow from 105.106.96.0/19 
+allow from 105.107.0.0/17 
+allow from 105.107.128.0/18 
+allow from 105.108.0.0/16 
+allow from 105.109.0.0/17 
+allow from 105.109.192.0/18 
+allow from 105.110.0.0/17 
+allow from 105.110.128.0/18 
+allow from 105.110.192.0/18 
+allow from 105.111.128.0/18 
+allow from 105.111.16.0/20 
+allow from 105.111.48.0/20 
+allow from 105.111.64.0/19 
+allow from 105.111.96.0/19 
+allow from 105.96.0.0/12 
+allow from 105.96.0.0/17 
+....
+...
+..
+.
+
+```
+## Application config
+
+```bash
+$ ipfinder -g
+Enter Your Api key:free
+Enter your lang:en
+```
